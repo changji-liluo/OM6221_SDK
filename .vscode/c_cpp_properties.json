@@ -1,0 +1,34 @@
+{
+  "configurations": [
+    {
+      "name": "OM6221 STM32F103C8 Keil",
+      "compilerPath": "D:/Tools/keilv5/ARM/ARMCC/Bin/armcc.exe",
+      "intelliSenseMode": "windows-msvc-arm",
+      "cStandard": "c99",
+      "cppStandard": "c++14",
+      "defines": [
+        "STM32F10X_MD",
+        "USE_STDPERIPH_DRIVER",
+        "__CC_ARM",
+        "__MICROLIB"
+      ],
+      "includePath": [
+        "${workspaceFolder}/OM6221_STM32_RTX_test_v15/OM6221_STM32_RTX_test_v15/User",
+        "${workspaceFolder}/OM6221_STM32_RTX_test_v15/OM6221_STM32_RTX_test_v15/User/BSP",
+        "${workspaceFolder}/OM6221_STM32_RTX_test_v15/OM6221_STM32_RTX_test_v15/User/APP",
+        "${workspaceFolder}/OM6221_STM32_RTX_test_v15/OM6221_STM32_RTX_test_v15/Libraries/CMSIS",
+        "${workspaceFolder}/OM6221_STM32_RTX_test_v15/OM6221_STM32_RTX_test_v15/Libraries/CMSIS/startup",
+        "${workspaceFolder}/OM6221_STM32_RTX_test_v15/OM6221_STM32_RTX_test_v15/Libraries/FWlib/inc",
+        "${workspaceFolder}/OM6221_STM32_RTX_test_v15/OM6221_STM32_RTX_test_v15/Project/RTE/_OM6221_STM32_RTX"
+      ],
+      "browse": {
+        "path": [
+          "${workspaceFolder}/OM6221_STM32_RTX_test_v15/OM6221_STM32_RTX_test_v15/User",
+          "${workspaceFolder}/OM6221_STM32_RTX_test_v15/OM6221_STM32_RTX_test_v15/Libraries"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}

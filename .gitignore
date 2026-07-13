@@ -1,0 +1,14 @@
+# Reference SDK and original archives kept locally only.
+OM6220_STM32_RTX_test_v11/
+*.zip
+*.rar
+
+# Keil generated outputs and user-local files.
+**/Project/Output/
+**/Project/*.uvguix.*
+**/Project/JLinkLog.txt
+**/Project/*.bak
+**/Project/*.Bak
+
+# Codex/local helper state.
+.agents/
